@@ -1,0 +1,13 @@
+{
+  "name": "react-nest",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "dev:front": "npm run dev --workspace=frontend",
+    "build" : "npm run build --workspace=frontend",
+    "start:front": "npm run preview --workspace=frontend"
+  }
+}

@@ -3,12 +3,16 @@
   "version": "0.0.0",
   "private": true,
   "workspaces": [
+    "backend",
     "frontend",
     "shared"
   ],
   "scripts": {
+    "dev:back": "npm run start:dev --workspace=backend",
     "dev:front": "npm run dev --workspace=frontend",
-    "build" : "npm run build --workspace=frontend",
+    "dev:shared": "npm run watch --workspace=shared",
+    "build": "npm run build --workspace=shared --workspace=backend --workspace=frontend",
+    "start:back": "npm run start:prod --workspace=backend",
     "start:front": "npm run preview --workspace=frontend"
   }
 }
